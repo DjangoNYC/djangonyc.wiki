@@ -1,14 +1,14 @@
-# Companies providing Django consulting and development services
+## Companies providing Django consulting and development services
 ***
 
-# Companies and Organizations using Django
+## Companies and Organizations using Django
 ***
-## Technology 
+### Technology 
+ 
+### Financial
 
-## Financial
+### Marketing
 
-## Marketing
+### News/Media
 
-## News/Media
-
-## Education
+### Education

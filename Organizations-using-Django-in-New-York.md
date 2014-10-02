@@ -13,6 +13,7 @@
 ### Education
 
 ### Financial
+[Tower Research Capital LLC](http://www.tower-research.com/)
 [TrustedInsight](https://www.thetrustedinsight.com/), Peer Based Collaboration for the Global LP Community, Manhattan
 
 ### Legal
@@ -28,6 +29,8 @@
 [Suitey](https://suitey.com/), Technology-powered full service real estate brokerage, Manhattan 
 
 ### Technology 
+[Kinnek](http://www.kinnek.com/)
+[LunchHour](lunchhour.me/), Online speed dating for job interviewing
 [SawHorse Media](http://sawhorsemedia.com/), Company behind Muck Rack and Shorty Awards, Manhattan
 
 (Inspiration from [DjangoBoston](https://github.com/DjangoBoston/DjangoBoston/wiki/Companies-using-Django-in-Massachusetts))

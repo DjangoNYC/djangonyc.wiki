@@ -1,6 +1,9 @@
 ## Companies providing Django consulting and development services
+
 [BlenderBox](http://www.blenderbox.com/), Interactive design and development agency, Brooklyn
+
 [Burke Software](http://burkesoftware.com/), Education-focused Python/Django and JavaScript/AngularJS development shop, Manhattan
+
 [Lightmatter](http://www.lightmatter.com/), Startup-focused Python/Django and JavaScript/EmberJS development shop, Manhattan
 
 ## Companies and Organizations using Django

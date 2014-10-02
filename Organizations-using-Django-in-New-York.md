@@ -4,6 +4,8 @@
 
 [Burke Software](http://burkesoftware.com/), Education-focused Python/Django and JavaScript/AngularJS development shop, Manhattan
 
+[Kettle](http://kettlenyc.com/), Independent digital agency
+
 [Lightmatter](http://www.lightmatter.com/), Startup-focused Python/Django and JavaScript/EmberJS development shop, Manhattan
 
 ## Companies and Organizations using Django

@@ -30,5 +30,6 @@
 * [Kinnek](http://www.kinnek.com/)
 * [LunchHour](lunchhour.me/), Online speed dating for job interviewing
 * [SawHorse Media](http://sawhorsemedia.com/), Company behind Muck Rack and Shorty Awards, Manhattan
+* [OpenCrowd](http://www.opencrowd.com/), OpenCrowd is a design and technology services firm that builds custom web and mobile applications.
 
 (Inspiration from [DjangoBoston](https://github.com/DjangoBoston/DjangoBoston/wiki/Companies-using-Django-in-Massachusetts))

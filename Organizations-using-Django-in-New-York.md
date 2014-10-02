@@ -1,15 +1,28 @@
 ## Companies providing Django consulting and development services
+[BlenderBox](http://www.blenderbox.com/), Interactive design and development agency, Brooklyn
+[Burke Software](http://burkesoftware.com/), Education-focused Python/Django and JavaScript/AngularJS development shop, Manhattan
+[Lightmatter](http://www.lightmatter.com/), Startup-focused Python/Django and JavaScript/EmberJS development shop, Manhattan
 
 ## Companies and Organizations using Django
-### Technology 
- 
-### Financial
-
-### Marketing
-
-### News/Media
 
 ### Education
 
+### Financial
+[TrustedInsight](https://www.thetrustedinsight.com/), Peer Based Collaboration for the Global LP Community, Manhattan
+
+### Legal
+[Plainlegal](https://www.plainlegal.com/), Legal software that collects client details, prepares filings, and manages deadlines, Manhattan
+
+### News/Media
+[BuzzFeed](http://www.buzzfeed.com/), Media company focused on delivering news and viral content, Manhattan
+[Influenzer](http://www.influenzer.com/), Online community of product influencers, Manhattan
+
+### Marketing
+
+## Real Estate
+[Suitey](https://suitey.com/), Technology-powered full service real estate brokerage, Manhattan 
+
+### Technology 
+[SawHorse Media](http://sawhorsemedia.com/), Company behind Muck Rack and Shorty Awards, Manhattan
 
 (Inspiration from [DjangoBoston](https://github.com/DjangoBoston/DjangoBoston/wiki/Companies-using-Django-in-Massachusetts))

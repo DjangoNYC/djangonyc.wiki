@@ -14,6 +14,7 @@
 * [TrustedInsight](https://www.thetrustedinsight.com/), Peer Based Collaboration for the Global LP Community, Manhattan
 
 ### Legal
+* [Freelancers Union](https://www.freelancersunion.org/)
 * [Plainlegal](https://www.plainlegal.com/), Legal software that collects client details, prepares filings, and manages deadlines, Manhattan
 
 ### News/Media

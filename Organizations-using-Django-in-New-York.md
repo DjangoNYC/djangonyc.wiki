@@ -10,12 +10,13 @@
 ### Education
 
 ### Financial
+* [CoderLoan](http://www.coderloan.co/) Platform that finances education and facilitates student employment
 * [Tower Research Capital LLC](http://www.tower-research.com/)
 * [TrustedInsight](https://www.thetrustedinsight.com/), Peer Based Collaboration for the Global LP Community, Manhattan
 
 ### Legal
 * [Freelancers Union](https://www.freelancersunion.org/)
-* [Plainlegal](https://www.plainlegal.com/), Legal software that collects client details, prepares filings, and manages deadlines, Manhattan
+* [Plainlegal](https://www.plainlegal.com/), Legal software that automates administrative and repetitive work for law firms, Manhattan
 
 ### News/Media
 * [BuzzFeed](http://www.buzzfeed.com/), Media company focused on delivering news and viral content, Manhattan
@@ -25,8 +26,10 @@
 
 ## Real Estate
 * [Suitey](https://suitey.com/), Technology-powered full service real estate brokerage, Manhattan 
+* [Zenly](https://zenly.com/), Online marketplace for apartment rentals via video tours.
 
 ### Technology 
+* [FireStop](http://www.firestopapp.com/) Mobile software platform that enables firefighters to share critical response information and leverage data in real time
 * [Kinnek](http://www.kinnek.com/)
 * [LunchHour](lunchhour.me/), Online speed dating for job interviewing
 * [SawHorse Media](http://sawhorsemedia.com/), Company behind Muck Rack and Shorty Awards, Manhattan

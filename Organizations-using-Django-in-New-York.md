@@ -2,37 +2,51 @@
 
 * [BlenderBox](http://www.blenderbox.com/), Interactive design and development agency, Brooklyn
 * [Burke Software](http://burkesoftware.com/), Education-focused Python/Django and JavaScript/AngularJS development shop, Manhattan
+* [Cyrus Innovation](http://www.cyrusinnovation.com/), Agile focused non language specific development shop, Manhattan
 * [Kettle](http://kettlenyc.com/), Independent digital agency
 * [Lightmatter](http://www.lightmatter.com/), Startup-focused Python/Django and JavaScript/EmberJS development shop, Manhattan
+* [Open Crowd](http://opencrowd.com/), Manhattan
+* [Tivix](http://www.tivix.com/), SF based Python/Django and JavaScript/Angular development shop with an office in Manhattan
 
 ## Companies and Organizations using Django
 
 ### Education
 
 ### Financial
+* [Axial](http://www.axial.net/), Axial is the all-in-one solution for business development: from finding capital, to sourcing deals, to marketing and analytics, Manhattan
 * [CoderLoan](http://www.coderloan.co/), Platform that finances education and facilitates student employment
 * [Tower Research Capital LLC](http://www.tower-research.com/)
 * [TrustedInsight](https://www.thetrustedinsight.com/), Peer Based Collaboration for the Global LP Community, Manhattan
+* [YCharts](https://ycharts.com/), Web Based Financial Terminal, Manhattan
 
 ### Legal
 * [Freelancers Union](https://www.freelancersunion.org/)
 * [Plainlegal](https://www.plainlegal.com/), Legal software that automates administrative and repetitive work for law firms, Manhattan
 
+### Marketing/Advertising
+* [Market Bridge](http://www.market-bridge.com/), Technology driven solutions to grow revenue across all channels, Manhattan
+* [Chartbeat](https://chartbeat.com/), Metrics for Clicks and Attention from Content, Manhattan
+* [Percolate](https://percolate.com/), Platform for Marketing System of Record, Manhattan
+* [Ready Markets](http://www.readymarkets.com/), ReadyMarkets enables marketers to reach qualified, non-converted callers, by matching offline data from contact centers to online customers, Manhattan
+* [Reelio](https://reelio.com/), YouTube Marketing Insights, Manhattan
+
 ### News/Media
 * [BuzzFeed](http://www.buzzfeed.com/), Media company focused on delivering news and viral content, Manhattan
 * [Influenzer](http://www.influenzer.com/), Online community of product influencers, Manhattan
 
-### Marketing
-
-## Real Estate
+### Real Estate
 * [Suitey](https://suitey.com/), Technology-powered full service real estate brokerage, Manhattan 
 * [Zenly](https://zenly.com/), Online marketplace for apartment rentals via video tours.
 
 ### Technology 
+* [Go Butler](http://www.gobutlernow.com/), SMS for whatever you need 24/7 on demand, Manhattan
 * [FireStop](http://www.firestopapp.com/), Mobile software platform that enables firefighters to share critical response information and leverage data in real time
-* [Kinnek](http://www.kinnek.com/)
+* [Hinge](http://hinge.co/), Dating app that leverages your facebook friends, Manhattan
+* [Kinnek](http://www.kinnek.com/) Better Way to Purchase for Your Business, Manhattan
+* [Lulu](https://onlulu.com/) App for girls to review guys Manhattan
 * [LunchHour](lunchhour.me/), Online speed dating for job interviewing
+* [Rukkus](https://rukkus.com/), Best Prices for Event Tickets, Manhattan
 * [SawHorse Media](http://sawhorsemedia.com/), Company behind Muck Rack and Shorty Awards, Manhattan
-* [OpenCrowd](http://www.opencrowd.com/), OpenCrowd is a design and technology services firm that builds custom web and mobile applications.
+* [Venmo](https://venmo.com/), Make and Share Payments. Send Money Instantly, for Free, Manhattan
 
 (Inspiration from [DjangoBoston](https://github.com/DjangoBoston/DjangoBoston/wiki/Companies-using-Django-in-Massachusetts))

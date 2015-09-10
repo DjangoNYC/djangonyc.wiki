@@ -19,13 +19,16 @@
 * [TrustedInsight](https://www.thetrustedinsight.com/), Peer Based Collaboration for the Global LP Community, Manhattan
 * [YCharts](https://ycharts.com/), Web Based Financial Terminal, Manhattan
 
+### Healthcare
+* [Zipari](http://www.zipari.com/), Disrupting healthcare by introducing consumer-centric solutions for health plans, Brooklyn
+
 ### Legal
 * [Freelancers Union](https://www.freelancersunion.org/)
 * [Plainlegal](https://www.plainlegal.com/), Legal software that automates administrative and repetitive work for law firms, Manhattan
 
 ### Marketing/Advertising
-* [Market Bridge](http://www.market-bridge.com/), Technology driven solutions to grow revenue across all channels, Manhattan
 * [Chartbeat](https://chartbeat.com/), Metrics for Clicks and Attention from Content, Manhattan
+* [Market Bridge](http://www.market-bridge.com/), Technology driven solutions to grow revenue across all channels, Manhattan
 * [Percolate](https://percolate.com/), Platform for Marketing System of Record, Manhattan
 * [Ready Markets](http://www.readymarkets.com/), ReadyMarkets enables marketers to reach qualified, non-converted callers, by matching offline data from contact centers to online customers, Manhattan
 * [Reelio](https://reelio.com/), YouTube Marketing Insights, Manhattan

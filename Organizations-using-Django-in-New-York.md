@@ -11,6 +11,7 @@
 ## Companies and Organizations using Django
 
 ### Education
+* [Hickory](https://www.hickorytraining.com/), Hickory is the only training tool focused on retention, turning your sales and customer service staff into brand experts, Manhattan
 
 ### Financial
 * [Axial](http://www.axial.net/), Axial is the all-in-one solution for business development: from finding capital, to sourcing deals, to marketing and analytics, Manhattan

@@ -11,6 +11,7 @@
 ## Companies and Organizations using Django
 
 ### Education
+* [Flocabulary](https://www.flocabulary.com/), Flocabulary creates educational hip-hop videos, interactive activities and online assessments for students in grades K-12, Brooklyn
 * [Hickory](https://www.hickorytraining.com/), Hickory is the only training tool focused on retention, turning your sales and customer service staff into brand experts, Manhattan
 * [Newsela](https://newsela.com/),  Newsela publishes high-interest news articles daily at five levels of complexity for grades 2-12. Common Core–aligned quizzes attached to articles give educators and parents insight into their students’ reading strengths and weaknesses, Manhattan
 * [Success Academy](http://www.successacademies.org/), Charter schools in New York

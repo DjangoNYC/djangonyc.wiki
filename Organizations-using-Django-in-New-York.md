@@ -19,6 +19,7 @@
 ### Financial
 * [Axial](http://www.axial.net/), Axial is the all-in-one solution for business development: from finding capital, to sourcing deals, to marketing and analytics, Manhattan
 * [CoderLoan](http://www.coderloan.co/), Platform that finances education and facilitates student employment
+* [Mimetic Markets](https://m2.io/), A turnkey solution for Bitcoin exchanges & derivatives markets
 * [Tower Research Capital LLC](http://www.tower-research.com/)
 * [TrustedInsight](https://www.thetrustedinsight.com/), Peer Based Collaboration for the Global LP Community, Manhattan
 * [YCharts](https://ycharts.com/), Web Based Financial Terminal, Manhattan

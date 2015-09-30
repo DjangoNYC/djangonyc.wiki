@@ -15,6 +15,7 @@
 * [Hickory](https://www.hickorytraining.com/), Hickory is the only training tool focused on retention, turning your sales and customer service staff into brand experts, Manhattan
 * [Newsela](https://newsela.com/),  Newsela publishes high-interest news articles daily at five levels of complexity for grades 2-12. Common Core–aligned quizzes attached to articles give educators and parents insight into their students’ reading strengths and weaknesses, Manhattan
 * [Success Academy](http://www.successacademies.org/), Charter schools in New York
+* [WayUp](https://www.wayup.com/), Jobs & internships for college students, Manhattan
 
 ### Financial
 * [Axial](http://www.axial.net/), Axial is the all-in-one solution for business development: from finding capital, to sourcing deals, to marketing and analytics, Manhattan
@@ -56,6 +57,7 @@
 * [LunchHour](lunchhour.me/), Online speed dating for job interviewing
 * [MakeSpace](https://makespace.com/), Easy Storage, Manhattan
 * [NextCaller](https://nextcaller.com/), Next Caller increases sales conversions and agent efficiency by delivering rich caller data to agents in real time., Manhattan
+* [Paribus](https://paribus.co/), Paribus gets you money back on your online purchases, right from the inbox, Manhattan
 * [Rukkus](https://rukkus.com/), Best Prices for Event Tickets, Manhattan
 * [SawHorse Media](http://sawhorsemedia.com/), Company behind Muck Rack and Shorty Awards, Manhattan
 * [Spring](https://www.shopspring.com/), Shop and discover 800+ brands in one app with free shippning, Manhattan

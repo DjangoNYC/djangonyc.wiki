@@ -2,6 +2,7 @@
 
 * [BlenderBox](http://www.blenderbox.com/), Interactive design and development agency, Brooklyn
 * [Burke Software](http://burkesoftware.com/), Education-focused Python/Django and JavaScript/AngularJS development shop, Manhattan
+* [Clevertech](http://www.clevertech.biz/), Custom Designed Web and Mobile Applications, Manhattan
 * [Cyrus Innovation](http://www.cyrusinnovation.com/), Agile focused non language specific development shop, Manhattan
 * [Kettle](http://kettlenyc.com/), Independent digital agency
 * [Lightmatter](http://www.lightmatter.com/), Startup-focused Python/Django and JavaScript/EmberJS development shop, Manhattan

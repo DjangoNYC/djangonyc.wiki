@@ -50,8 +50,9 @@
 * [Zenly](https://zenly.com/), Online marketplace for apartment rentals via video tours.
 
 ### Technology 
-* [Go Butler](http://www.gobutlernow.com/), SMS for whatever you need 24/7 on demand, Manhattan
+* [EquityZen](https://equityzen.com/), A Marketplace for Private Investments, Manhattan
 * [FireStop](http://www.firestopapp.com/), Mobile software platform that enables firefighters to share critical response information and leverage data in real time
+* [Go Butler](http://www.gobutlernow.com/), SMS for whatever you need 24/7 on demand, Manhattan
 * [Hinge](http://hinge.co/), Dating app that leverages your facebook friends, Manhattan
 * [Jopwell](http://www.jopwell.com/), Helps minority candidates connect with the most sought after companies in the country, Manhattan
 * [Kinnek](http://www.kinnek.com/) Better Way to Purchase for Your Business, Manhattan

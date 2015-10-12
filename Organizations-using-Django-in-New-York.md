@@ -19,6 +19,7 @@
 * [WayUp](https://www.wayup.com/), Jobs & internships for college students, Manhattan
 
 ### Financial
+* [Agora](http://www.agoraforgood.com/), Agora helps you easily and effectively manage your philanthropic gifts, Manhattan
 * [Axial](http://www.axial.net/), Axial is the all-in-one solution for business development: from finding capital, to sourcing deals, to marketing and analytics, Manhattan
 * [CoderLoan](http://www.coderloan.co/), Platform that finances education and facilitates student employment
 * [Mimetic Markets](https://m2.io/), A turnkey solution for Bitcoin exchanges & derivatives markets

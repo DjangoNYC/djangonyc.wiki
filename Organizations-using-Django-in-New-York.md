@@ -51,7 +51,7 @@
 * [Zenly](https://zenly.com/), Online marketplace for apartment rentals via video tours.
 
 ### Technology 
-* [LeafLink](https://leaflink.com/), Online tools to manage your Cannabis Wholesale Activity, Manhattan
+* [LeafLink](http://leaflink.com/), Online tools to manage your Cannabis Wholesale Activity, Manhattan
 * [EquityZen](https://equityzen.com/), A Marketplace for Private Investments, Manhattan
 * [FireStop](http://www.firestopapp.com/), Mobile software platform that enables firefighters to share critical response information and leverage data in real time
 * [Go Butler](http://www.gobutlernow.com/), SMS for whatever you need 24/7 on demand, Manhattan

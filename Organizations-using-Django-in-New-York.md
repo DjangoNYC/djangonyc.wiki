@@ -64,7 +64,7 @@
 * [NextCaller](https://nextcaller.com/), Next Caller increases sales conversions and agent efficiency by delivering rich caller data to agents in real time., Manhattan
 * [Paribus](https://paribus.co/), Paribus gets you money back on your online purchases, right from the inbox, Manhattan
 * [Rukkus](https://rukkus.com/), Best Prices for Event Tickets, Manhattan
-* [SawHorse Media](http://sawhorsemedia.com/), Company behind Muck Rack and Shorty Awards, Manhattan
+* [Sawhorse Media](http://sawhorsemedia.com/), Company behind [Muck Rack](http://muckrack.com/) and [Shorty Awards](http://shortyawards.com/), Manhattan
 * [Spring](https://www.shopspring.com/), Shop and discover 800+ brands in one app with free shippning, Manhattan
 * [Venmo](https://venmo.com/), Make and Share Payments. Send Money Instantly, for Free, Manhattan
 

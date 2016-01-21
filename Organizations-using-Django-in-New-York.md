@@ -8,6 +8,7 @@
 * [Lightmatter](http://www.lightmatter.com/), Startup-focused Python/Django and JavaScript/EmberJS development shop, Manhattan
 * [Open Crowd](http://opencrowd.com/), Manhattan
 * [Tivix](http://www.tivix.com/), SF based Python/Django and JavaScript/Angular development shop with an office in Manhattan
+* [VeniVidi Solutions] (https://www.linkedin.com/company/venividi-solutions), NY based Python/Django data informatics company.
 
 ## Companies and Organizations using Django
 

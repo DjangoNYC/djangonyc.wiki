@@ -30,6 +30,7 @@
 
 ### Healthcare
 * [Zipari](http://www.zipari.com/), Disrupting healthcare by introducing consumer-centric solutions for health plans, Brooklyn
+* [Oscar](https://www.hioscar.com/jobs/), Healthcare is broken. Help us fix it.
 
 ### Legal
 * [Freelancers Union](https://www.freelancersunion.org/)
